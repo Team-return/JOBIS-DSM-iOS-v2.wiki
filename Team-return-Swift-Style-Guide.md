@@ -712,11 +712,13 @@ Team Aliens Swift Style Guide를 많이 참고했습니당
     - private 함수
 - 뷰 짤 때 함수는 다음과 같은 순서로 구성합니다
     ```swift
-    public override func attribute() { ... }
+    public override func addView() { ... }
+    
+    public override func setLayout() { ... }
     
     public override func bind() { ... }
     
-    public override func addView() { ... }
+    public override func configureViewController() { ... }
     
-    public override func layout() { ... }
+    public override func configureNavigation() { ... }
     ```
